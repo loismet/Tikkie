@@ -5,9 +5,9 @@
 	<meta charset="UTF-8">
 	<meta name="author" content="[JOUW NAAM]">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="Personal training bij Trainmore. Namaak voor FED 25/26.">
+	<meta name="description" content="Personal training bij TrainMore: wat je doel ook is, personal training maakt het mogelijk.">
 
-	<title>Trainmore – Personal training</title>
+	<title>TrainMore – Personal training</title>
 
 	<link href="styles/style.css" rel="stylesheet">
 	<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
@@ -16,18 +16,25 @@
 <body>
 	<a href="#inhoud">Direct naar inhoud</a>
 
+	<!-- HEADER -->
 	<header>
-		<a href="index.html" aria-label="Trainmore homepage">TRAINMORE</a>
+		<a href="index.html" aria-label="TrainMore homepage">
+			<img src="images/logo-trainmore.svg" alt="TrainMore" width="250" height="40">
+		</a>
 
-		<button aria-expanded="false" aria-controls="hoofdmenu">Menu</button>
+		<a href="#">Join now</a>
+
+		<button aria-expanded="false" aria-controls="hoofdmenu" aria-label="Menu">
+			<img src="images/icon-menu.svg" alt="" width="40" height="40">
+		</button>
 
 		<nav id="hoofdmenu" aria-label="Hoofdmenu">
 			<ul>
-				<li><a href="index.html">Home</a></li>
+				<li><a href="#">Memberships</a></li>
 				<li><a href="#">Clubs</a></li>
-				<li><a href="#">Lidmaatschappen</a></li>
+				<li><a href="#">Classes</a></li>
 				<li><a href="personal-training.html" aria-current="page">Personal training</a></li>
-				<li><a href="#">Groepslessen</a></li>
+				<li><a href="#">Services</a></li>
 			</ul>
 		</nav>
 	</header>
@@ -36,116 +43,449 @@
 
 		<!-- HERO -->
 		<section aria-labelledby="pt-titel">
-			<h1 id="pt-titel">[Personal training]</h1>
-			<p>[Introtekst over personal training]</p>
-			<a href="#aanmelden">Plan een intake</a>
-			<img src="images/personal-training.webp" alt="[beschrijving afbeelding]" width="800" height="600">
+			<img src="images/pt-hero.webp" alt="Personal trainer begeleidt een sporter bij een oefening" width="600" height="900">
+			<h1 id="pt-titel">Personal training</h1>
+			<p>Wat je doel ook is, personal training maakt het mogelijk.</p>
+			<p><strong>Grote dromen?</strong> Een HYROX finishen, een marathon lopen of die summer body behalen. Alles is mogelijk met personal training.</p>
+			<p>De Personal Trainers bij TrainMore zijn jouw <strong>gamechanger</strong>: mentale coach, techniektrainer, accountability partner en motivator in één.</p>
+			<a href="#aanmelden">Start jouw PT journey</a>
+			<a href="#trainers">Check available trainers</a>
 		</section>
 
-		<!-- HOE WERKT HET (stappen) -->
-		<section aria-labelledby="stappen-titel">
-			<h2 id="stappen-titel">[Zo werkt het]</h2>
-			<ol>
+		<!-- MEET YOUR GAMECHANGER (carrousel) -->
+		<section aria-labelledby="gamechanger-titel">
+			<h2 id="gamechanger-titel">Meet your gamechanger:</h2>
+			<ul>
 				<li>
-					<h3>[Stap 1]</h3>
-					<p>[Toelichting]</p>
+					<figure>
+						<img src="images/pt-techniekleraar.webp" alt="Personal trainer corrigeert de houding van een sporter met dumbbells" width="500" height="750">
+						<figcaption>Techniekleraar</figcaption>
+					</figure>
 				</li>
 				<li>
-					<h3>[Stap 2]</h3>
-					<p>[Toelichting]</p>
+					<figure>
+						<img src="images/pt-mentale-coach.webp" alt="" width="500" height="750">
+						<!-- TODO: controleren, 2e kaart staat niet volledig op de screenshot -->
+						<figcaption>Mentale coach</figcaption>
+					</figure>
 				</li>
 				<li>
-					<h3>[Stap 3]</h3>
-					<p>[Toelichting]</p>
+					<figure>
+						<img src="images/pt-accountability.webp" alt="" width="500" height="750">
+						<figcaption>Accountability partner</figcaption>
+					</figure>
 				</li>
-			</ol>
+				<li>
+					<figure>
+						<img src="images/pt-motivator.webp" alt="" width="500" height="750">
+						<figcaption>Motivator</figcaption>
+					</figure>
+				</li>
+			</ul>
 		</section>
 
-		<!-- TRAINERS -->
-		<section aria-labelledby="trainers-titel">
-			<h2 id="trainers-titel">[Onze trainers]</h2>
+		<!-- AANMELDFORMULIER -->
+		<section id="aanmelden" aria-labelledby="start-titel">
+			<h2 id="start-titel">Lets get started!</h2>
+			<p>Personal training is beschikbaar bij geselecteerde TrainMore clubs. Kies de locatie waar jij personal training wilt volgen. Staat jouw home club niet in de lijst? Geen probleem, kies eentje in de buurt en we denken graag met je mee over de mogelijkheden. Jouw gegevens worden gedeeld met de zelfstandige personal trainer van jouw club voor opvolgcontact. Voor meer informatie zie ons <a href="#">Privacybeleid</a>.</p>
+
+			<form action="#">
+				<label for="locatie">Voorkeurslocatie*</label>
+				<select id="locatie" name="locatie" required aria-describedby="locatie-hint">
+					<option value="">Kies een locatie</option>
+					<option>TrainMore Rotterdam Delftse Poort</option>
+					<option>TrainMore Utrecht Janskerkhof</option>
+					<option>TrainMore Bilthoven Leyenseweg</option>
+					<option>TrainMore Amsterdam Papaverweg</option>
+					<option>TrainMore Amsterdam Oosterdok</option>
+					<option>TrainMore Amsterdam Buitenveldert</option>
+				</select>
+				<p id="locatie-hint">Kies de locatie waar je personal training wilt doen.</p>
+
+				<label for="doel">Fitness doel*</label>
+				<select id="doel" name="doel" required aria-describedby="doel-hint">
+					<!-- TODO: opties staan niet op de screenshot, controleren op de site -->
+					<option value="">Kies je doel</option>
+					<option>Afvallen</option>
+					<option>Spiermassa opbouwen</option>
+					<option>Conditie verbeteren</option>
+					<option>Trainen voor een event (bijv. HYROX of marathon)</option>
+				</select>
+				<p id="doel-hint">Kies je fitness doel.</p>
+
+				<label for="voornaam">Voornaam*</label>
+				<input type="text" id="voornaam" name="voornaam" autocomplete="given-name" required>
+
+				<label for="achternaam">Achternaam*</label>
+				<input type="text" id="achternaam" name="achternaam" autocomplete="family-name" required>
+
+				<label for="email">Email*</label>
+				<input type="email" id="email" name="email" autocomplete="email" required>
+
+				<fieldset>
+					<legend>Telefoonnummer</legend>
+					<label for="landcode">Country Code</label>
+					<input type="tel" id="landcode" name="landcode" autocomplete="tel-country-code" placeholder="+31">
+
+					<label for="telefoon">Telefoonnummer</label>
+					<input type="tel" id="telefoon" name="telefoon" autocomplete="tel-national">
+				</fieldset>
+
+				<label for="geboortedatum">Date of Birth*</label>
+				<input type="date" id="geboortedatum" name="geboortedatum" autocomplete="bday" required>
+
+				<button type="submit">Submit</button>
+			</form>
+		</section>
+
+		<!-- MAKE EVERY SESSION COUNT -->
+		<section aria-labelledby="session-titel">
+			<img src="images/pt-session.webp" alt="Personal trainer en sporter duwen samen een sled door de club" width="360" height="240">
+			<h2 id="session-titel">Make every session count</h2>
+			<p>Heb je net die extra push nodig? Wil je jouw techniek of trainingsplan finetunen? Of werk je toe naar een specifiek doel?</p>
+			<p>Een <strong>personal trainer</strong> helpt je met een plan dat werkt voor jouw lichaam en jouw goals. Voor je het weet boek je resultaten die je zelf niet voor mogelijk hield.</p>
+			<p>In bijna elke TrainMore club kun je terecht voor Personal Training. Ben je geïnteresseerd? Laat jouw gegevens achter in het formulier hieronder. No strings attached, wij denken gewoon met je mee.</p>
+			<a href="#aanmelden">Start jouw PT journey</a>
+			<a href="#trainers">Check available trainers</a>
+		</section>
+
+		<!-- FREE TRIAL -->
+		<section aria-labelledby="trial-titel">
+			<h2 id="trial-titel">Eerst proberen? Boek je gratis workout!</h2>
+			<a href="#">Free trial</a>
+		</section>
+
+		<!-- TRAINERS + FILTER -->
+		<section id="trainers" aria-labelledby="trainers-titel">
+			<h2 id="trainers-titel">Onze personal trainers.</h2>
+
+			<label for="club-filter">Filter op club</label>
+			<select id="club-filter" name="club-filter">
+				<option value="all">All clubs</option>
+				<option>Amsterdam Beethovenstraat</option>
+				<option>Amsterdam Noordermarkt</option>
+				<option>Den Haag Savornin</option>
+				<option>Rotterdam Blaak</option>
+				<option>Rotterdam Delftse Poort</option>
+				<option>Rotterdam Rijnhaven</option>
+				<option>Zoetermeer Stadshart</option>
+			</select>
+
 			<ul>
 				<li>
 					<article>
-						<img src="images/trainer-1.webp" alt="" width="300" height="300">
-						<h3>[Naam trainer]</h3>
-						<p>[Specialisatie]</p>
+						<img src="images/trainer-placeholder.webp" alt="" width="560" height="710">
+						<h3>Job van Es</h3>
+						<p>Rotterdam Blaak</p>
+						<a href="#">Learn more <span>over Job van Es</span></a>
 					</article>
 				</li>
 				<li>
 					<article>
-						<img src="images/trainer-2.webp" alt="" width="300" height="300">
-						<h3>[Naam trainer]</h3>
-						<p>[Specialisatie]</p>
+						<img src="images/trainer-pawel-kopcinski.webp" alt="" width="560" height="710">
+						<h3>Paweł Kopciński</h3>
+						<p>Amsterdam Beethovenstraat</p>
+						<a href="#">Learn more <span>over Paweł Kopciński</span></a>
+					</article>
+				</li>
+				<li>
+					<article>
+						<img src="images/trainer-camila-kaufmann.webp" alt="" width="560" height="710">
+						<h3>Camila Kaufmann</h3>
+						<p>Rotterdam Rijnhaven</p>
+						<a href="#">Learn more <span>over Camila Kaufmann</span></a>
+					</article>
+				</li>
+				<li>
+					<article>
+						<img src="images/trainer-placeholder.webp" alt="" width="560" height="710">
+						<h3>Bert Baptist</h3>
+						<p>Zoetermeer Stadshart</p>
+						<a href="#">Learn more <span>over Bert Baptist</span></a>
+					</article>
+				</li>
+				<li>
+					<article>
+						<img src="images/trainer-placeholder.webp" alt="" width="560" height="710">
+						<h3>Anneloes de Groot</h3>
+						<p>Den Haag Savornin</p>
+						<a href="#">Learn more <span>over Anneloes de Groot</span></a>
+					</article>
+				</li>
+				<li>
+					<article>
+						<img src="images/trainer-zi-yang.webp" alt="" width="560" height="710">
+						<h3>Zi Yang</h3>
+						<p>Rotterdam Rijnhaven</p>
+						<a href="#">Learn more <span>over Zi Yang</span></a>
+					</article>
+				</li>
+				<li>
+					<article>
+						<img src="images/trainer-vasileios-katos.webp" alt="" width="560" height="710">
+						<h3>Vasileios Katos</h3>
+						<p>Rotterdam Rijnhaven</p>
+						<a href="#">Learn more <span>over Vasileios Katos</span></a>
+					</article>
+				</li>
+				<li>
+					<article>
+						<img src="images/trainer-tiffany-georgia.webp" alt="" width="560" height="710">
+						<h3>Tiffany Georgia</h3>
+						<p>Amsterdam Noordermarkt</p>
+						<a href="#">Learn more <span>over Tiffany Georgia</span></a>
+					</article>
+				</li>
+				<li>
+					<article>
+						<img src="images/trainer-glavine-bernadina.webp" alt="" width="560" height="710">
+						<h3>Glavine Bernadina</h3>
+						<p>Rotterdam Delftse Poort</p>
+						<a href="#">Learn more <span>over Glavine Bernadina</span></a>
+					</article>
+				</li>
+			</ul>
+
+			<button>Load more</button>
+		</section>
+
+		<!-- READY FOR ACTION -->
+		<section aria-labelledby="action-titel">
+			<img src="images/pt-gesprek.webp" alt="Personal trainer in gesprek met een sporter aan tafel" width="360" height="240">
+			<h2 id="action-titel">Ready for action?</h2>
+			<p>Klaar om van start te gaan, maar ben je even vastgelopen in de PT-game? Onze FAQ of team helpt je graag weer in beweging! We denken met je mee.</p>
+			<a href="#aanmelden">Start jouw PT journey</a>
+			<a href="#faq">Check FAQ</a>
+		</section>
+
+		<!-- CLUBS MET PERSONAL TRAINING -->
+		<section aria-labelledby="clubs-titel">
+			<h2 id="clubs-titel">Zoek een club met personal training</h2>
+			<ul>
+				<li>
+					<article>
+						<p>50% korting. Tot 8 maanden. + €0 opstartkosten.</p>
+						<h3><a href="#">TrainMore Rotterdam Delftse Poort</a></h3>
+						<address>Weena 505<br>3013 AL Rotterdam</address>
+						<p>Vanaf <s>€67</s> €33,50</p>
+					</article>
+				</li>
+				<li>
+					<article>
+						<p>50% korting. Tot 8 maanden. + €0 opstartkosten.</p>
+						<h3><a href="#">TrainMore Utrecht Janskerkhof</a></h3>
+						<address>Drift 9<br>3512 BR Utrecht</address>
+						<p>Vanaf <s>€57</s> €28,50</p>
+					</article>
+				</li>
+				<li>
+					<article>
+						<p>50% korting. Tot 8 maanden. + €0 opstartkosten.</p>
+						<h3><a href="#">TrainMore Bilthoven Leyenseweg</a></h3>
+						<address>Leyenseweg 115K<br>3721 BC Bilthoven</address>
+						<p>Vanaf <s>€52</s> €26</p>
+					</article>
+				</li>
+				<li>
+					<article>
+						<p>50% korting. Tot 8 maanden. + €0 opstartkosten.</p>
+						<h3><a href="#">TrainMore Amsterdam Papaverweg</a></h3>
+						<address>Vlierweg 1<br>1032 LG Amsterdam</address>
+						<p>Vanaf <s>€77</s> €38,50</p>
+					</article>
+				</li>
+				<li>
+					<article>
+						<p>50% korting. Tot 8 maanden. + €0 opstartkosten.</p>
+						<h3><a href="#">TrainMore Amsterdam Oosterdok</a></h3>
+						<address>Oosterdokskade 63<br>1011 DL Amsterdam</address>
+						<p>Vanaf <s>€75</s> €37,50</p>
+					</article>
+				</li>
+				<li>
+					<article>
+						<p>50% korting. Tot 8 maanden. + €0 opstartkosten.</p>
+						<h3><a href="#">TrainMore Amsterdam Buitenveldert</a></h3>
+						<address>Van Boshuizenstraat 699<br>1082 AZ Amsterdam</address>
+						<p>Vanaf <s>€87</s> €43,50</p>
+					</article>
+				</li>
+				<li>
+					<article>
+						<p>50% korting. Tot 8 maanden. + €0 opstartkosten.</p>
+						<h3><a href="#">TrainMore Amsterdam Amstelveenseweg</a></h3>
+						<address>Amstelveenseweg 136<br>1075 XM Amsterdam</address>
+						<p>Vanaf <s>€72</s> €36</p>
+					</article>
+				</li>
+				<li>
+					<article>
+						<p>50% korting. Tot 8 maanden. + €0 opstartkosten.</p>
+						<h3><a href="#">TrainMore Eindhoven Strijp-S</a></h3>
+						<address>Machinekamerplein 34-38<br>5617 AP Eindhoven</address>
+						<p>Vanaf <s>€67</s> €33,50</p>
+					</article>
+				</li>
+				<li>
+					<article>
+						<p>50% korting. Tot 8 maanden. + €0 opstartkosten.</p>
+						<h3><a href="#">TrainMore Eindhoven Lichttoren</a></h3>
+						<address>Lichttoren 14<br>5611 BJ Eindhoven</address>
+						<p>Vanaf <s>€62</s> €31</p>
+					</article>
+				</li>
+				<li>
+					<article>
+						<p>50% korting. Tot 8 maanden. + €0 opstartkosten.</p>
+						<h3><a href="#">TrainMore Amsterdam Slotervaart</a></h3>
+						<address>Louweweg 6<br>1066 EC Amsterdam</address>
+						<p>Vanaf <s>€62</s> €31</p>
+					</article>
+				</li>
+				<li>
+					<article>
+						<p>50% korting. Tot 8 maanden. + €0 opstartkosten.</p>
+						<h3><a href="#">TrainMore Rotterdam Middellandstraat</a></h3>
+						<address>1e Middellandstraat 68A<br>3021 BE Rotterdam</address>
+						<p>Vanaf <s>€52</s> €26</p>
+					</article>
+				</li>
+				<li>
+					<article>
+						<p>50% korting. Tot 8 maanden. + €0 opstartkosten.</p>
+						<h3><a href="#">TrainMore Rotterdam Meent</a></h3>
+						<address>Meent 132 B<br>3011 JS Rotterdam</address>
+						<p>Vanaf <s>€65</s> €32,50</p>
+					</article>
+				</li>
+				<li>
+					<article>
+						<p>50% korting. Tot 8 maanden. + €0 opstartkosten.</p>
+						<h3><a href="#">TrainMore Rotterdam Coolsingel</a></h3>
+						<address>Coolsingel 51<br>3012 AB Rotterdam</address>
+						<p>Vanaf <s>€65</s> €32,50</p>
 					</article>
 				</li>
 			</ul>
 		</section>
 
-		<!-- PAKKETTEN -->
-		<section aria-labelledby="pakketten-titel">
-			<h2 id="pakketten-titel">[Pakketten]</h2>
-			<table>
-				<caption>[Prijzen personal training]</caption>
-				<thead>
-					<tr>
-						<th scope="col">Pakket</th>
-						<th scope="col">Sessies</th>
-						<th scope="col">Prijs</th>
-					</tr>
-				</thead>
-				<tbody>
-					<tr>
-						<th scope="row">[Pakket A]</th>
-						<td>[..]</td>
-						<td>[€ ..]</td>
-					</tr>
-					<tr>
-						<th scope="row">[Pakket B]</th>
-						<td>[..]</td>
-						<td>[€ ..]</td>
-					</tr>
-				</tbody>
-			</table>
-		</section>
-
-		<!-- AANMELDFORMULIER -->
-		<section id="aanmelden" aria-labelledby="aanmelden-titel">
-			<h2 id="aanmelden-titel">[Plan een gratis intake]</h2>
-			<form action="#">
-				<label for="naam">Naam</label>
-				<input type="text" id="naam" name="naam" autocomplete="name" required>
-
-				<label for="email">E-mailadres</label>
-				<input type="email" id="email" name="email" autocomplete="email" required>
-
-				<fieldset>
-					<legend>Wat is je doel?</legend>
-					<label><input type="radio" name="doel" value="afvallen"> Afvallen</label>
-					<label><input type="radio" name="doel" value="spiermassa"> Spiermassa opbouwen</label>
-					<label><input type="radio" name="doel" value="fitter"> Fitter worden</label>
-				</fieldset>
-
-				<label for="bericht">Opmerking (optioneel)</label>
-				<textarea id="bericht" name="bericht" rows="4"></textarea>
-
-				<button type="submit">Verstuur</button>
-			</form>
+		<!-- FAQ -->
+		<section id="faq" aria-labelledby="faq-titel">
+			<h2 id="faq-titel">Veelgestelde vragen (FAQ)</h2>
+			<!-- TODO: antwoorden staan dichtgeklapt op de screenshots, overnemen van de site -->
+			<details>
+				<summary>Wie zijn de personal trainers bij TrainMore?</summary>
+				<p>[Antwoord]</p>
+			</details>
+			<details>
+				<summary>Heb ik een TrainMore-membership nodig om personal training te boeken?</summary>
+				<p>[Antwoord]</p>
+			</details>
+			<details>
+				<summary>In welke TrainMore-clubs is personal training beschikbaar?</summary>
+				<p>[Antwoord]</p>
+			</details>
+			<details>
+				<summary>Hoe vind ik een trainer en hoe neem ik contact op?</summary>
+				<p>[Antwoord]</p>
+			</details>
+			<details>
+				<summary>Met wie heb ik een overeenkomst?</summary>
+				<p>[Antwoord]</p>
+			</details>
+			<details>
+				<summary>Wat moet ik regelen voordat ik begin?</summary>
+				<p>[Antwoord]</p>
+			</details>
+			<details>
+				<summary>Zelfstandige PT's – hoe kan ik contact opnemen?</summary>
+				<p>[Antwoord]</p>
+			</details>
+			<details>
+				<summary>Wat als ik me zorgen maak over een trainer in de club?</summary>
+				<p>[Antwoord]</p>
+			</details>
+			<details>
+				<summary>Mag ik mijn eigen personal trainer meenemen?</summary>
+				<p>[Antwoord]</p>
+			</details>
 		</section>
 
 	</main>
 
+	<!-- FOOTER -->
 	<footer>
-		<nav aria-label="Footer">
-			<h2>Trainmore</h2>
+		<img src="images/logo-trainmore-zwart.svg" alt="TrainMore" width="550" height="90">
+
+		<nav aria-label="Footer hoofdmenu">
 			<ul>
-				<li><a href="#">Over ons</a></li>
-				<li><a href="#">Werken bij</a></li>
-				<li><a href="#">Contact</a></li>
-				<li><a href="#">Privacy</a></li>
+				<li><a href="#">Memberships</a></li>
+				<li><a href="#">Clubs</a></li>
+				<li><a href="#">Classes</a></li>
+				<li><a href="#">Services</a></li>
 			</ul>
 		</nav>
-		<p><small>&copy; Trainmore – namaak voor schoolopdracht FED 25/26 (HvA)</small></p>
+
+		<ul>
+			<li><a href="#"><img src="images/app-store.svg" alt="Download on the App Store" width="200" height="70"></a></li>
+			<li><a href="#"><img src="images/play-store.svg" alt="Download on the Play Store" width="200" height="70"></a></li>
+		</ul>
+
+		<ul>
+			<li><a href="#" aria-label="Facebook"><img src="images/icon-facebook.svg" alt="" width="30" height="30"></a></li>
+			<li><a href="#" aria-label="Instagram"><img src="images/icon-instagram.svg" alt="" width="30" height="30"></a></li>
+			<li><a href="#" aria-label="YouTube"><img src="images/icon-youtube.svg" alt="" width="30" height="30"></a></li>
+			<li><a href="#" aria-label="TikTok"><img src="images/icon-tiktok.svg" alt="" width="30" height="30"></a></li>
+			<li><a href="#" aria-label="LinkedIn"><img src="images/icon-linkedin.svg" alt="" width="30" height="30"></a></li>
+		</ul>
+
+		<nav aria-labelledby="footer-clubs">
+			<h2 id="footer-clubs">Clubs</h2>
+			<ul>
+				<li><a href="#">Amsterdam</a></li>
+				<li><a href="#">Rotterdam</a></li>
+				<li><a href="#">Bilthoven</a></li>
+				<li><a href="#">Bussum</a></li>
+				<li><a href="#">Den Haag</a></li>
+				<li><a href="#">Eindhoven</a></li>
+				<li><a href="#">Groningen</a></li>
+				<li><a href="#">Haarlem</a></li>
+				<li><a href="#">Leiden</a></li>
+				<li><a href="#">Leusden</a></li>
+				<li><a href="#">Utrecht</a></li>
+			</ul>
+		</nav>
+
+		<nav aria-labelledby="footer-info">
+			<h2 id="footer-info">Meer informatie</h2>
+			<ul>
+				<li><a href="#">Over ons</a></li>
+				<li><a href="#">€1 korting per workout</a></li>
+				<li><a href="#">Membership takeover</a></li>
+				<li><a href="#">TrainMore voor Studenten</a></li>
+				<li><a href="#">Bring a friend</a></li>
+				<li><a href="#">TrainMore app</a></li>
+			</ul>
+		</nav>
+
+		<nav aria-labelledby="footer-support">
+			<h2 id="footer-support">Support</h2>
+			<ul>
+				<li><a href="#">Contact us</a></li>
+				<li><a href="#faq">FAQ</a></li>
+				<li><a href="#">Werken bij TrainMore</a></li>
+			</ul>
+		</nav>
+
+		<ul>
+			<li><a href="#">Terms and conditions</a></li>
+			<li><a href="#">Promotion terms</a></li>
+			<li><a href="#">Cookie policy</a></li>
+			<li><a href="#">Privacybeleid</a></li>
+			<li><a href="#">Huisregels</a></li>
+		</ul>
+
+		<p><small>© 2026 Alle rechten voorbehouden door Urban Gym Group</small></p>
 	</footer>
 
 	<script defer src="scripts/script.js"></script>

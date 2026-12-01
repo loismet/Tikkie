@@ -5,31 +5,44 @@
 	<meta charset="UTF-8">
 	<meta name="author" content="[JOUW NAAM]">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="Trainmore – sportschool met vestigingen door heel Nederland. Namaak voor FED 25/26.">
+	<meta name="description" content="TrainMore – sportscholen door heel Nederland. Black Friday: 50% korting tot 8 maanden.">
 
-	<title>Trainmore – Homepage</title>
+	<title>TrainMore – Home</title>
 
 	<link href="styles/style.css" rel="stylesheet">
 	<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 </head>
 
 <body>
-	<!-- skiplink: toetsenbordgebruikers kunnen direct naar de inhoud -->
 	<a href="#inhoud">Direct naar inhoud</a>
 
-	<header>
-		<a href="index.html" aria-label="Trainmore homepage">TRAINMORE</a>
+	<!-- ACTIEBALK BOVENAAN -->
+	<aside aria-label="Actie">
+		<p>Black Friday verlengd t/m zondag. 50% korting tot 8 maanden + €0 opstartkosten</p>
+		<p>Nog <time datetime="PT7H35M24S">00d 07u 35m 24s</time></p>
+		<a href="#deal">Ontdek de deal</a>
+		<button aria-label="Actiebalk sluiten">×</button>
+	</aside>
 
-		<!-- micro-interactie 1: het menu (zie scripts/script.js) -->
-		<button aria-expanded="false" aria-controls="hoofdmenu">Menu</button>
+	<!-- HEADER -->
+	<header>
+		<a href="index.html" aria-label="TrainMore homepage">
+			<img src="images/logo-trainmore.svg" alt="TrainMore" width="250" height="40">
+		</a>
+
+		<a href="#">Join now</a>
+
+		<button aria-expanded="false" aria-controls="hoofdmenu" aria-label="Menu">
+			<img src="images/icon-menu.svg" alt="" width="40" height="40">
+		</button>
 
 		<nav id="hoofdmenu" aria-label="Hoofdmenu">
 			<ul>
-				<li><a href="index.html" aria-current="page">Home</a></li>
+				<li><a href="#">Memberships</a></li>
 				<li><a href="#">Clubs</a></li>
-				<li><a href="#">Lidmaatschappen</a></li>
+				<li><a href="#">Classes</a></li>
 				<li><a href="personal-training.html">Personal training</a></li>
-				<li><a href="#">Groepslessen</a></li>
+				<li><a href="#">Services</a></li>
 			</ul>
 		</nav>
 	</header>
@@ -38,96 +51,238 @@
 
 		<!-- HERO -->
 		<section aria-labelledby="hero-titel">
-			<h1 id="hero-titel">[Hero-titel van Trainmore]</h1>
-			<p>[Korte introtekst uit de hero]</p>
-			<a href="#">Word lid</a>
-			<img src="images/hero.webp" alt="[beschrijving hero-afbeelding]" width="800" height="600">
+			<img src="images/hero-black-friday.webp" alt="Twee sporters doen lachend buikspieroefeningen op de sprintbaan" width="688" height="1200">
+			<h1 id="hero-titel">Black Friday.</h1>
+			<h2>50% korting. Tot 8 maanden.</h2>
+			<p>+ €0 opstartkosten en maak automatisch kans op een gratis membership. <strong>Verlengd t/m zondag.</strong></p>
+			<a href="#">Vind jouw home club</a>
+			<a href="#">Free trial</a>
 		</section>
 
-		<!-- USP's / VOORDELEN -->
-		<section aria-labelledby="voordelen-titel">
-			<h2 id="voordelen-titel">[Waarom Trainmore]</h2>
-			<ul>
-				<li>
-					<h3>[Voordeel 1]</h3>
-					<p>[Toelichting]</p>
-				</li>
-				<li>
-					<h3>[Voordeel 2]</h3>
-					<p>[Toelichting]</p>
-				</li>
-				<li>
-					<h3>[Voordeel 3]</h3>
-					<p>[Toelichting]</p>
-				</li>
-			</ul>
-		</section>
-
-		<!-- LIDMAATSCHAPPEN -->
-		<section aria-labelledby="lidmaatschap-titel">
-			<h2 id="lidmaatschap-titel">[Lidmaatschappen]</h2>
+		<!-- BENEFITS (carrousel) -->
+		<section aria-labelledby="benefits-titel">
+			<h2 id="benefits-titel">TrainMore benefits</h2>
 			<ul>
 				<li>
 					<article>
-						<h3>[Lidmaatschap A]</h3>
-						<p><data value="0">[€ .. per 4 weken]</data></p>
-						<ul>
-							<li>[Wat zit erin]</li>
-							<li>[Wat zit erin]</li>
-						</ul>
-						<a href="#">Kies [A]</a>
+						<img src="images/benefit-korting.webp" alt="" width="580" height="700">
+						<h3>€1 korting per workout</h3>
+						<a href="#">Zo werkt het</a>
 					</article>
 				</li>
 				<li>
 					<article>
-						<h3>[Lidmaatschap B]</h3>
-						<p><data value="0">[€ .. per 4 weken]</data></p>
-						<ul>
-							<li>[Wat zit erin]</li>
-							<li>[Wat zit erin]</li>
-						</ul>
-						<a href="#">Kies [B]</a>
+						<img src="images/benefit-2.webp" alt="" width="580" height="700">
+						<!-- TODO: titel van de 2e kaart staat niet volledig op de screenshot -->
+						<h3>[Tweede benefit]</h3>
+						<a href="#">[Linktekst]</a>
 					</article>
 				</li>
 			</ul>
 		</section>
 
-		<!-- CLUB ZOEKEN -->
-		<section aria-labelledby="club-titel">
-			<h2 id="club-titel">[Vind een club bij jou in de buurt]</h2>
-			<form action="#" role="search">
-				<label for="club-zoek">Plaats of postcode</label>
-				<input type="search" id="club-zoek" name="club" autocomplete="postal-code">
-				<button type="submit">Zoeken</button>
-			</form>
+		<!-- MEMBERSHIPS -->
+		<section aria-labelledby="toegang-titel">
+			<h2 id="toegang-titel">Kies je toegang, unlock meer perks</h2>
+			<p>Elke dag dezelfde club of elke week een andere stad? Kies je homeclub en daarna de access die bij je routine past.</p>
+
+			<ul>
+				<li>
+					<article>
+						<h3>Home</h3>
+						<ul>
+							<li><del>Toegang tot andere TrainMore clubs</del></li>
+							<li>Onbeperkt trainen in je homeclub</li>
+							<li>€1 terug per workout</li>
+						</ul>
+					</article>
+				</li>
+				<li>
+					<article>
+						<h3>Area</h3>
+						<p>Alleen beschikbaar in Amsterdam</p>
+						<ul>
+							<li><del>Toegang tot clubs buiten je area</del></li>
+							<li>Toegang tot alle clubs in je deel van Amsterdam</li>
+							<li>€1 terug per workout</li>
+						</ul>
+					</article>
+				</li>
+				<li>
+					<article>
+						<h3>City</h3>
+						<ul>
+							<li><del>Toegang tot clubs in andere steden</del></li>
+							<li>Toegang tot alle TrainMore clubs in jouw stad</li>
+							<li>€1 terug per workout</li>
+						</ul>
+					</article>
+				</li>
+				<li>
+					<article>
+						<h3>Country</h3>
+						<ul>
+							<li>Toegang tot alle TrainMore clubs in heel NL</li>
+							<li>€1 terug per workout</li>
+							<li>Train waar je dag je ook brengt</li>
+						</ul>
+					</article>
+				</li>
+			</ul>
+
+			<a href="#">Vind jouw home club</a>
 		</section>
 
-		<!-- FAQ -->
-		<section aria-labelledby="faq-titel">
-			<h2 id="faq-titel">[Veelgestelde vragen]</h2>
-			<details>
-				<summary>[Vraag 1]</summary>
-				<p>[Antwoord 1]</p>
-			</details>
-			<details>
-				<summary>[Vraag 2]</summary>
-				<p>[Antwoord 2]</p>
-			</details>
+		<!-- BLACK FRIDAY BANNER -->
+		<section id="deal" aria-labelledby="deal-titel">
+			<h2 id="deal-titel">Black Friday verlengd: 50% korting. Tot 8 maanden + €0 opstartkosten</h2>
+			<a href="#">Ontdek alles over deze deal</a>
+		</section>
+
+		<!-- NIEUWE CLUBS (carrousel) -->
+		<section aria-labelledby="clubs-titel">
+			<h2 id="clubs-titel">Nieuwe clubs &amp; coming soon.</h2>
+			<ul>
+				<li>
+					<article>
+						<p>Nu open</p>
+						<img src="images/club-rotterdam-rijnhaven.webp" alt="Trainingsvloer van TrainMore Rotterdam Rijnhaven" width="580" height="820">
+						<h3>Rotterdam Rijnhaven</h3>
+						<a href="#">Bekijk club</a>
+					</article>
+				</li>
+				<li>
+					<article>
+						<p>Nu open</p>
+						<img src="images/club-2.webp" alt="" width="580" height="820">
+						<!-- TODO: naam 2e club staat niet volledig op de screenshot -->
+						<h3>[Tweede club]</h3>
+						<a href="#">Bekijk club</a>
+					</article>
+				</li>
+			</ul>
+		</section>
+
+		<!-- VIDEO -->
+		<section aria-label="Sfeervideo">
+			<video src="videos/trainmore.mp4" poster="images/video-poster.webp" muted loop playsinline controls width="688" height="600">
+				Je browser ondersteunt geen video.
+			</video>
+		</section>
+
+		<!-- FREE TRIAL -->
+		<section aria-labelledby="trial-titel">
+			<h2 id="trial-titel">Eerst proberen? Boek je gratis workout!</h2>
+			<a href="#">Free trial</a>
+		</section>
+
+		<!-- MEMBERSHIP TAKE-OVER -->
+		<section aria-labelledby="takeover-titel">
+			<img src="images/membership-takeover.webp" alt="Personal trainer geeft een sporter een high five tijdens een oefening" width="420" height="280">
+			<h2 id="takeover-titel">Membership take-over</h2>
+			<p>Stap vandaag nog over naar TrainMore en wij betalen je nieuwe membership tot je oude contract afloopt. Klaar om te switchen?</p>
+			<p>Let's go!</p>
+			<a href="#">Ontdek meer</a>
+		</section>
+
+		<!-- PARTNERS -->
+		<section aria-labelledby="partners-titel">
+			<h2 id="partners-titel">Onze partners</h2>
+			<ul>
+				<li><img src="images/partner-redbull.svg" alt="Red Bull" width="100" height="60"></li>
+				<li><img src="images/partner-technogym.svg" alt="Technogym" width="200" height="60"></li>
+				<!-- TODO: 3e partner staat niet volledig op de screenshot -->
+				<li><img src="images/partner-3.svg" alt="[Derde partner]" width="100" height="60"></li>
+			</ul>
+		</section>
+
+		<!-- COMMUNITY -->
+		<section aria-labelledby="community-titel">
+			<h2 id="community-titel">Spotted: our TrainMore community.</h2>
+			<ul>
+				<li><img src="images/community-1.webp" alt="Sporter loopt door de club met een drankje in zijn hand" width="300" height="300"></li>
+				<li><img src="images/community-2.webp" alt="" width="300" height="300"></li>
+				<li><img src="images/community-3.webp" alt="Twee sporters op de loopband" width="300" height="300"></li>
+				<li><img src="images/community-4.webp" alt="Sporter doet pull-ups in het rek" width="300" height="300"></li>
+			</ul>
+			<button>Toon meer</button>
 		</section>
 
 	</main>
 
+	<!-- FOOTER -->
 	<footer>
-		<nav aria-label="Footer">
-			<h2>Trainmore</h2>
+		<img src="images/logo-trainmore-zwart.svg" alt="TrainMore" width="550" height="90">
+
+		<nav aria-label="Footer hoofdmenu">
 			<ul>
-				<li><a href="#">Over ons</a></li>
-				<li><a href="#">Werken bij</a></li>
-				<li><a href="#">Contact</a></li>
-				<li><a href="#">Privacy</a></li>
+				<li><a href="#">Memberships</a></li>
+				<li><a href="#">Clubs</a></li>
+				<li><a href="#">Classes</a></li>
+				<li><a href="#">Services</a></li>
 			</ul>
 		</nav>
-		<p><small>&copy; Trainmore – namaak voor schoolopdracht FED 25/26 (HvA)</small></p>
+
+		<ul>
+			<li><a href="#"><img src="images/app-store.svg" alt="Download on the App Store" width="200" height="70"></a></li>
+			<li><a href="#"><img src="images/play-store.svg" alt="Download on the Play Store" width="200" height="70"></a></li>
+		</ul>
+
+		<ul>
+			<li><a href="#" aria-label="Facebook"><img src="images/icon-facebook.svg" alt="" width="30" height="30"></a></li>
+			<li><a href="#" aria-label="Instagram"><img src="images/icon-instagram.svg" alt="" width="30" height="30"></a></li>
+			<li><a href="#" aria-label="YouTube"><img src="images/icon-youtube.svg" alt="" width="30" height="30"></a></li>
+			<li><a href="#" aria-label="TikTok"><img src="images/icon-tiktok.svg" alt="" width="30" height="30"></a></li>
+			<li><a href="#" aria-label="LinkedIn"><img src="images/icon-linkedin.svg" alt="" width="30" height="30"></a></li>
+		</ul>
+
+		<nav aria-labelledby="footer-clubs">
+			<h2 id="footer-clubs">Clubs</h2>
+			<ul>
+				<li><a href="#">Amsterdam</a></li>
+				<li><a href="#">Rotterdam</a></li>
+				<li><a href="#">Bilthoven</a></li>
+				<li><a href="#">Bussum</a></li>
+				<li><a href="#">Den Haag</a></li>
+				<li><a href="#">Eindhoven</a></li>
+				<li><a href="#">Groningen</a></li>
+				<li><a href="#">Haarlem</a></li>
+				<li><a href="#">Leiden</a></li>
+				<li><a href="#">Leusden</a></li>
+				<li><a href="#">Utrecht</a></li>
+			</ul>
+		</nav>
+
+		<nav aria-labelledby="footer-info">
+			<h2 id="footer-info">Meer informatie</h2>
+			<ul>
+				<li><a href="#">Over ons</a></li>
+				<li><a href="#">€1 korting per workout</a></li>
+				<li><a href="#">Membership takeover</a></li>
+				<li><a href="#">TrainMore voor Studenten</a></li>
+				<li><a href="#">Bring a friend</a></li>
+				<li><a href="#">TrainMore app</a></li>
+			</ul>
+		</nav>
+
+		<nav aria-labelledby="footer-support">
+			<h2 id="footer-support">Support</h2>
+			<ul>
+				<li><a href="#">Contact us</a></li>
+				<li><a href="#">FAQ</a></li>
+				<li><a href="#">Werken bij TrainMore</a></li>
+			</ul>
+		</nav>
+
+		<ul>
+			<li><a href="#">Terms and conditions</a></li>
+			<li><a href="#">Promotion terms</a></li>
+			<li><a href="#">Cookie policy</a></li>
+			<li><a href="#">Privacybeleid</a></li>
+			<li><a href="#">Huisregels</a></li>
+		</ul>
+
+		<p><small>© 2026 Alle rechten voorbehouden door Urban Gym Group</small></p>
 	</footer>
 
 	<script defer src="scripts/script.js"></script>
