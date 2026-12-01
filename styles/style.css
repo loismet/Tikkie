@@ -1,41 +1,25 @@
-/* Trainmore namaak – FED 25/26
-   Basis: https://github.com/shooft/FED25-26
-   Opzet met hulp van Claude (AI) – zie bronnenlijst in README.md */
-
 /**************/
 /* CSS REMEDY */
 /**************/
 *, *::after, *::before {
-	box-sizing: border-box;
+  box-sizing:border-box;  
 }
+
+
+
 
 
 
 /*********************/
 /* CUSTOM PROPERTIES */
 /*********************/
-/* TODO: vervang de kleuren door de exacte huisstijlkleuren van Trainmore
-   (pipet-tool in je browser devtools of een color picker) */
 :root {
-	--color-text: #111;
-	--color-background: #fff;
-	--color-accent: #ffd400;      /* placeholder accentkleur */
-	--color-accent-text: #111;
-	--color-surface: #f2f2f2;
-
-	--font-body: system-ui, sans-serif;
-	--space: 1rem;
-	--radius: 0.5em;
+	/* startje */
+	--color-text:#111;
+	--color-background:#eee;
 }
 
-/* donker thema: volgt de instelling van het systeem */
-@media (prefers-color-scheme: dark) {
-	:root {
-		--color-text: #f2f2f2;
-		--color-background: #111;
-		--color-surface: #222;
-	}
-}
+
 
 
 
@@ -43,136 +27,5 @@
 /* JOUW STYLING */
 /****************/
 
-/* ALGEMEEN */
-body {
-	margin: 0;
-	font-family: var(--font-body);
-	color: var(--color-text);
-	background-color: var(--color-background);
-	line-height: 1.5;
-}
+/* jouw code */
 
-img {
-	max-width: 100%;
-	height: auto;
-}
-
-main > section {
-	padding: calc(var(--space) * 2) var(--space);
-}
-
-/* SKIPLINK: alleen zichtbaar bij focus */
-body > a:first-child {
-	position: absolute;
-	translate: 0 -200%;
-}
-
-body > a:first-child:focus {
-	translate: 0 0;
-	background: var(--color-accent);
-	color: var(--color-accent-text);
-	padding: var(--space);
-}
-
-/* FOCUS: altijd goed zichtbaar */
-:focus-visible {
-	outline: 3px solid var(--color-accent);
-	outline-offset: 3px;
-}
-
-/* HEADER */
-header {
-	display: flex;
-	flex-wrap: wrap;
-	justify-content: space-between;
-	align-items: center;
-	padding: var(--space);
-}
-
-/* MENU (mobiel): dicht, tot JS de class "open" toevoegt */
-header nav {
-	flex-basis: 100%;
-	display: none;
-}
-
-header nav.open {
-	display: block;
-}
-
-header nav ul {
-	list-style: none;
-	margin: 0;
-	padding: 0;
-}
-
-header nav a[aria-current="page"] {
-	font-weight: bold;
-}
-
-/* KNOPPEN & CTA-LINKS */
-button,
-main section > a {
-	font: inherit;
-	display: inline-block;
-	padding: 0.75em 1.5em;
-	border: none;
-	border-radius: var(--radius);
-	background-color: var(--color-accent);
-	color: var(--color-accent-text);
-	text-decoration: none;
-	cursor: pointer;
-}
-
-/* LIJSTEN MET KAARTEN */
-main section > ul {
-	list-style: none;
-	padding: 0;
-	display: grid;
-	gap: var(--space);
-}
-
-main section > ul > li {
-	background-color: var(--color-surface);
-	border-radius: var(--radius);
-	padding: var(--space);
-}
-
-/* FORMULIEREN */
-form {
-	display: grid;
-	gap: 0.5em;
-}
-
-input, textarea {
-	font: inherit;
-	padding: 0.5em;
-}
-
-/* GROTERE SCHERMEN: mobile first, dus min-width */
-@media (min-width: 48em) {
-	header button {
-		display: none;
-	}
-
-	header nav {
-		display: block;
-		flex-basis: auto;
-	}
-
-	header nav ul {
-		display: flex;
-		gap: var(--space);
-	}
-
-	main section > ul {
-		grid-template-columns: repeat(auto-fit, minmax(15em, 1fr));
-	}
-}
-
-/* minder beweging als de gebruiker dat wil */
-@media (prefers-reduced-motion: reduce) {
-	*, *::before, *::after {
-		animation-duration: 0.01ms !important;
-		transition-duration: 0.01ms !important;
-	}
-}

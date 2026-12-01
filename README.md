@@ -16,13 +16,13 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken voor kick-off werkgroep</summary>
 
   ### Auteur:
-  [JOUW NAAM]
+  Sanne 't Hooft (vervangen door jouw naam)
 
   #### Je startniveau:
-  [KIES: zwart, rood óf blauw]
+  hier je startniveau (kies uit zwart, rood óf blauw)
 
   #### Je focus:
-  [KIES: responsive óf surface plane]
+  hier je focus (kies uit responsive óf surface plane)
  
 </details>
 
@@ -36,16 +36,15 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken voor kick-off werkgroep</summary>
 
   ### Je opdracht:
-  [Trainmore](https://trainmore.com/nl-NL/) – website van de Nederlandse sportschoolketen Trainmore.  
-  Ik maak twee pagina's na: de **Homepage** en de **Personal training** pagina.
+  link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
 
   #### Screenshot(s) van de eerste pagina (small screen): 
-  Homepage  
-  <img src="readme-images/homepage-mobiel.png" width="375px" alt="Mobiele weergave van de Trainmore homepage">
+  hier de naam van de pagina  
+  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
 
   #### Screenshot(s) van de tweede pagina (small screen):
-  Personal training  
-  <img src="readme-images/personal-training-mobiel.png" width="375px" alt="Mobiele weergave van de Trainmore personal training pagina">
+  hier de naam van de pagina  
+  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
  
 </details>
 
@@ -230,9 +229,8 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   Nb. ChatGpT en andere AI horen er ook bij.
   Nb. Vermeld de bronnen ook in je code.
 
-  1. Basiswebsite FED 25/26 – https://github.com/shooft/FED25-26
-  2. Origineel: Trainmore – https://trainmore.com/nl-NL/
-  3. Claude (AI, Anthropic) – hulp bij opzet projectstructuur, README en HTML-skelet van beide pagina's (december 2026)
-  4. ...
+  1. bron 1
+  2. bron 2
+  3. ...
 
 </details>
