@@ -16,13 +16,13 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken voor kick-off werkgroep</summary>
 
   ### Auteur:
-  Sanne 't Hooft (vervangen door jouw naam)
+  [JOUW NAAM]
 
   #### Je startniveau:
-  hier je startniveau (kies uit zwart, rood óf blauw)
+  [KIES: zwart, rood óf blauw]
 
   #### Je focus:
-  hier je focus (kies uit responsive óf surface plane)
+  [KIES: responsive óf surface plane]
  
 </details>
 
@@ -36,15 +36,16 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken voor kick-off werkgroep</summary>
 
   ### Je opdracht:
-  link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
+  [Trainmore](https://trainmore.com/nl-NL/) – website van de Nederlandse sportschoolketen Trainmore.  
+  Ik maak twee pagina's na: de **Homepage** en de **Personal training** pagina.
 
   #### Screenshot(s) van de eerste pagina (small screen): 
-  hier de naam van de pagina  
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
+  Homepage  
+  <img src="readme-images/homepage-mobiel.png" width="375px" alt="Mobiele weergave van de Trainmore homepage">
 
   #### Screenshot(s) van de tweede pagina (small screen):
-  hier de naam van de pagina  
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
+  Personal training  
+  <img src="readme-images/personal-training-mobiel.png" width="375px" alt="Mobiele weergave van de Trainmore personal training pagina">
  
 </details>
 
@@ -229,8 +230,9 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   Nb. ChatGpT en andere AI horen er ook bij.
   Nb. Vermeld de bronnen ook in je code.
 
-  1. bron 1
-  2. bron 2
-  3. ...
+  1. Basiswebsite FED 25/26 – https://github.com/shooft/FED25-26
+  2. Origineel: Trainmore – https://trainmore.com/nl-NL/
+  3. Claude (AI, Anthropic) – hulp bij opzet projectstructuur, README en HTML-skelet van beide pagina's (december 2026)
+  4. ...
 
 </details>

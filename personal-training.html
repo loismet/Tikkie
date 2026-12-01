@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="author" content="[JOUW NAAM]">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="Personal training bij Trainmore. Namaak voor FED 25/26.">
+
+	<title>Trainmore – Personal training</title>
+
+	<link href="styles/style.css" rel="stylesheet">
+	<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+
+<body>
+	<a href="#inhoud">Direct naar inhoud</a>
+
+	<header>
+		<a href="index.html" aria-label="Trainmore homepage">TRAINMORE</a>
+
+		<button aria-expanded="false" aria-controls="hoofdmenu">Menu</button>
+
+		<nav id="hoofdmenu" aria-label="Hoofdmenu">
+			<ul>
+				<li><a href="index.html">Home</a></li>
+				<li><a href="#">Clubs</a></li>
+				<li><a href="#">Lidmaatschappen</a></li>
+				<li><a href="personal-training.html" aria-current="page">Personal training</a></li>
+				<li><a href="#">Groepslessen</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<main id="inhoud">
+
+		<!-- HERO -->
+		<section aria-labelledby="pt-titel">
+			<h1 id="pt-titel">[Personal training]</h1>
+			<p>[Introtekst over personal training]</p>
+			<a href="#aanmelden">Plan een intake</a>
+			<img src="images/personal-training.webp" alt="[beschrijving afbeelding]" width="800" height="600">
+		</section>
+
+		<!-- HOE WERKT HET (stappen) -->
+		<section aria-labelledby="stappen-titel">
+			<h2 id="stappen-titel">[Zo werkt het]</h2>
+			<ol>
+				<li>
+					<h3>[Stap 1]</h3>
+					<p>[Toelichting]</p>
+				</li>
+				<li>
+					<h3>[Stap 2]</h3>
+					<p>[Toelichting]</p>
+				</li>
+				<li>
+					<h3>[Stap 3]</h3>
+					<p>[Toelichting]</p>
+				</li>
+			</ol>
+		</section>
+
+		<!-- TRAINERS -->
+		<section aria-labelledby="trainers-titel">
+			<h2 id="trainers-titel">[Onze trainers]</h2>
+			<ul>
+				<li>
+					<article>
+						<img src="images/trainer-1.webp" alt="" width="300" height="300">
+						<h3>[Naam trainer]</h3>
+						<p>[Specialisatie]</p>
+					</article>
+				</li>
+				<li>
+					<article>
+						<img src="images/trainer-2.webp" alt="" width="300" height="300">
+						<h3>[Naam trainer]</h3>
+						<p>[Specialisatie]</p>
+					</article>
+				</li>
+			</ul>
+		</section>
+
+		<!-- PAKKETTEN -->
+		<section aria-labelledby="pakketten-titel">
+			<h2 id="pakketten-titel">[Pakketten]</h2>
+			<table>
+				<caption>[Prijzen personal training]</caption>
+				<thead>
+					<tr>
+						<th scope="col">Pakket</th>
+						<th scope="col">Sessies</th>
+						<th scope="col">Prijs</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<th scope="row">[Pakket A]</th>
+						<td>[..]</td>
+						<td>[€ ..]</td>
+					</tr>
+					<tr>
+						<th scope="row">[Pakket B]</th>
+						<td>[..]</td>
+						<td>[€ ..]</td>
+					</tr>
+				</tbody>
+			</table>
+		</section>
+
+		<!-- AANMELDFORMULIER -->
+		<section id="aanmelden" aria-labelledby="aanmelden-titel">
+			<h2 id="aanmelden-titel">[Plan een gratis intake]</h2>
+			<form action="#">
+				<label for="naam">Naam</label>
+				<input type="text" id="naam" name="naam" autocomplete="name" required>
+
+				<label for="email">E-mailadres</label>
+				<input type="email" id="email" name="email" autocomplete="email" required>
+
+				<fieldset>
+					<legend>Wat is je doel?</legend>
+					<label><input type="radio" name="doel" value="afvallen"> Afvallen</label>
+					<label><input type="radio" name="doel" value="spiermassa"> Spiermassa opbouwen</label>
+					<label><input type="radio" name="doel" value="fitter"> Fitter worden</label>
+				</fieldset>
+
+				<label for="bericht">Opmerking (optioneel)</label>
+				<textarea id="bericht" name="bericht" rows="4"></textarea>
+
+				<button type="submit">Verstuur</button>
+			</form>
+		</section>
+
+	</main>
+
+	<footer>
+		<nav aria-label="Footer">
+			<h2>Trainmore</h2>
+			<ul>
+				<li><a href="#">Over ons</a></li>
+				<li><a href="#">Werken bij</a></li>
+				<li><a href="#">Contact</a></li>
+				<li><a href="#">Privacy</a></li>
+			</ul>
+		</nav>
+		<p><small>&copy; Trainmore – namaak voor schoolopdracht FED 25/26 (HvA)</small></p>
+	</footer>
+
+	<script defer src="scripts/script.js"></script>
+</body>
+
+</html>

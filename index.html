@@ -1,21 +1,136 @@
 <!DOCTYPE html>
 <html lang="nl">
-	
+
 <head>
 	<meta charset="UTF-8">
-	<meta name="author" content="jouw naam">
+	<meta name="author" content="[JOUW NAAM]">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	
-	<title>Howdy FED2526</title>
-	
+	<meta name="description" content="Trainmore – sportschool met vestigingen door heel Nederland. Namaak voor FED 25/26.">
+
+	<title>Trainmore – Homepage</title>
+
 	<link href="styles/style.css" rel="stylesheet">
 	<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 </head>
 
 <body>
-	<h1>Howdy FED2526</h1>
+	<!-- skiplink: toetsenbordgebruikers kunnen direct naar de inhoud -->
+	<a href="#inhoud">Direct naar inhoud</a>
+
+	<header>
+		<a href="index.html" aria-label="Trainmore homepage">TRAINMORE</a>
+
+		<!-- micro-interactie 1: het menu (zie scripts/script.js) -->
+		<button aria-expanded="false" aria-controls="hoofdmenu">Menu</button>
+
+		<nav id="hoofdmenu" aria-label="Hoofdmenu">
+			<ul>
+				<li><a href="index.html" aria-current="page">Home</a></li>
+				<li><a href="#">Clubs</a></li>
+				<li><a href="#">Lidmaatschappen</a></li>
+				<li><a href="personal-training.html">Personal training</a></li>
+				<li><a href="#">Groepslessen</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<main id="inhoud">
+
+		<!-- HERO -->
+		<section aria-labelledby="hero-titel">
+			<h1 id="hero-titel">[Hero-titel van Trainmore]</h1>
+			<p>[Korte introtekst uit de hero]</p>
+			<a href="#">Word lid</a>
+			<img src="images/hero.webp" alt="[beschrijving hero-afbeelding]" width="800" height="600">
+		</section>
+
+		<!-- USP's / VOORDELEN -->
+		<section aria-labelledby="voordelen-titel">
+			<h2 id="voordelen-titel">[Waarom Trainmore]</h2>
+			<ul>
+				<li>
+					<h3>[Voordeel 1]</h3>
+					<p>[Toelichting]</p>
+				</li>
+				<li>
+					<h3>[Voordeel 2]</h3>
+					<p>[Toelichting]</p>
+				</li>
+				<li>
+					<h3>[Voordeel 3]</h3>
+					<p>[Toelichting]</p>
+				</li>
+			</ul>
+		</section>
+
+		<!-- LIDMAATSCHAPPEN -->
+		<section aria-labelledby="lidmaatschap-titel">
+			<h2 id="lidmaatschap-titel">[Lidmaatschappen]</h2>
+			<ul>
+				<li>
+					<article>
+						<h3>[Lidmaatschap A]</h3>
+						<p><data value="0">[€ .. per 4 weken]</data></p>
+						<ul>
+							<li>[Wat zit erin]</li>
+							<li>[Wat zit erin]</li>
+						</ul>
+						<a href="#">Kies [A]</a>
+					</article>
+				</li>
+				<li>
+					<article>
+						<h3>[Lidmaatschap B]</h3>
+						<p><data value="0">[€ .. per 4 weken]</data></p>
+						<ul>
+							<li>[Wat zit erin]</li>
+							<li>[Wat zit erin]</li>
+						</ul>
+						<a href="#">Kies [B]</a>
+					</article>
+				</li>
+			</ul>
+		</section>
+
+		<!-- CLUB ZOEKEN -->
+		<section aria-labelledby="club-titel">
+			<h2 id="club-titel">[Vind een club bij jou in de buurt]</h2>
+			<form action="#" role="search">
+				<label for="club-zoek">Plaats of postcode</label>
+				<input type="search" id="club-zoek" name="club" autocomplete="postal-code">
+				<button type="submit">Zoeken</button>
+			</form>
+		</section>
+
+		<!-- FAQ -->
+		<section aria-labelledby="faq-titel">
+			<h2 id="faq-titel">[Veelgestelde vragen]</h2>
+			<details>
+				<summary>[Vraag 1]</summary>
+				<p>[Antwoord 1]</p>
+			</details>
+			<details>
+				<summary>[Vraag 2]</summary>
+				<p>[Antwoord 2]</p>
+			</details>
+		</section>
+
+	</main>
+
+	<footer>
+		<nav aria-label="Footer">
+			<h2>Trainmore</h2>
+			<ul>
+				<li><a href="#">Over ons</a></li>
+				<li><a href="#">Werken bij</a></li>
+				<li><a href="#">Contact</a></li>
+				<li><a href="#">Privacy</a></li>
+			</ul>
+		</nav>
+		<p><small>&copy; Trainmore – namaak voor schoolopdracht FED 25/26 (HvA)</small></p>
+	</footer>
 
 	<script defer src="scripts/script.js"></script>
 </body>
-	
+
 </html>
