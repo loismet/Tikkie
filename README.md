@@ -16,13 +16,13 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken voor kick-off werkgroep</summary>
 
   ### Auteur:
-  Sanne 't Hooft (vervangen door jouw naam)
+  Loïs Metzelaar
 
   #### Je startniveau:
-  hier je startniveau (kies uit zwart, rood óf blauw)
+  Blauw
 
   #### Je focus:
-  hier je focus (kies uit responsive óf surface plane)
+  Responsive
  
 </details>
 
@@ -230,8 +230,10 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   Nb. ChatGpT en andere AI horen er ook bij.
   Nb. Vermeld de bronnen ook in je code.
 
-  1. bron 1
-  2. bron 2
-  3. ...
+  1. Basiswebsite FED 25/26 – https://github.com/shooft/FED25-26
+  2. Origineel: TrainMore homepage – https://trainmore.com/nl-NL/
+  3. Origineel: TrainMore personal training pagina (teksten, trainers, clubs en prijzen overgenomen van de site)
+  4. Claude (AI, Anthropic) – hulp bij het opzetten van de GitHub-repository en het uitschrijven van de HTML van beide pagina's op basis van mijn screenshots (1 december 2026)
+  5. ...
 
 </details>
